@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín</title>
+
+<style>
+
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#ffe6f0;
+font-family:Arial;
+overflow:hidden;
+}
+
+/* árbol */
+.tree{
+position:absolute;
+bottom:0;
+width:10px;
+height:150px;
+background:brown;
+}
+
+.tree::before,
+.tree::after{
+content:"";
+position:absolute;
+width:10px;
+height:80px;
+background:brown;
+transform-origin:bottom;
+}
+
+.tree::before{
+transform:rotate(-30deg);
+left:-20px;
+top:-60px;
+}
+
+.tree::after{
+transform:rotate(30deg);
+left:20px;
+top:-60px;
+}
+
+/* carta */
+.San_Valentin{
+position:absolute;
+top:40%;
+background:white;
+padding:20px;
+border-radius:15px;
+font-size:30px;
+color:red;
+animation:aparecer 3s infinite alternate;
+}
+
+@keyframes aparecer{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="tree"></div>
+
+<div class="San_Valentin">
+Te amo ❤️
+</div>
+
+</body>
+</html>
